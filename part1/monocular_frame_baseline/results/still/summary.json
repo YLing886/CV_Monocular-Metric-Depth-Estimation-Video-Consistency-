@@ -1,0 +1,33 @@
+{
+  "model": "depth-anything/Depth-Anything-V2-Small-hf",
+  "revision": null,
+  "frames": 422,
+  "source_frames": 422,
+  "source_fps": 29.99928911637165,
+  "source_wh": [
+    1080,
+    1920
+  ],
+  "evaluation_wh": [
+    360,
+    640
+  ],
+  "network_hw": [
+    518,
+    294
+  ],
+  "gpu": "Tesla T4",
+  "peak_gpu_MiB": 164.8984375,
+  "parameters": 24785089,
+  "latency_ms": 60.199091700721,
+  "inference_fps": 16.61154631653725,
+  "color_limits": [
+    0.011636200901120898,
+    6.022806558609008
+  ],
+  "flow_threshold_px": 1,
+  "mean_pair_mae": 0.0042984115157271964,
+  "mean_valid_fraction": 0.9952612104941937,
+  "evaluated_pairs": 421,
+  "peak_frame": 360
+}
