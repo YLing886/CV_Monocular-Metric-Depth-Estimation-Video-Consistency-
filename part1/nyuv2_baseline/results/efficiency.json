@@ -1,0 +1,19 @@
+{
+  "measurement": "infer_image pipeline; excludes disk I/O and alignment",
+  "samples": 100,
+  "warmup": 5,
+  "fps": 10.554278283247436,
+  "latency_ms": 94.74830710000106,
+  "peak_allocated_MiB": 282.662109375,
+  "gpu": "Tesla T4",
+  "parameters": 24785089,
+  "source_hw": [
+    480,
+    640
+  ],
+  "network_hw": [
+    518,
+    686
+  ],
+  "precision": "torch.float32"
+}

@@ -9,3 +9,7 @@ The classical stereo baseline evaluates StereoBM and StereoSGBM on 15 Middlebury
 ## Part 1 · Frame-wise monocular depth
 
 [Executed notebooks, metrics, figures and videos](part1/monocular_frame_baseline/README.md)
+
+## Part 1 · NYUv2 relative-depth baseline
+
+[Executed notebook, evaluation protocol and results](part1/nyuv2_baseline/README.md)
