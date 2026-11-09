@@ -1,0 +1,43 @@
+{
+  "model": "Video Depth Anything Small",
+  "mode": "offline relative depth",
+  "frames": 70,
+  "fps_source": 24.0,
+  "input_frames_sha256": "b9e4693b708422cc4c4840c87d87ec856245f463deab21e2e8e8644ec96b9cdf",
+  "baseline_predictions_sha256": "ef74f0ee46bad402ddf470a0a1c959ee928d7abdf2cac728581e55883e5a1883",
+  "checkpoint_sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609",
+  "weights_url": "https://huggingface.co/depth-anything/Video-Depth-Anything-Small/resolve/main/video_depth_anything_vits.pth",
+  "revision": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+  "input_size": 518,
+  "network_hw": [
+    [
+      518,
+      924
+    ]
+  ],
+  "output_hw": [
+    360,
+    640
+  ],
+  "precision": "FP16 autocast",
+  "gpu": "Tesla T4",
+  "parameters": 29035137,
+  "total_inference_seconds": 14.944210183999985,
+  "amortized_ms_per_frame": 213.4887169142855,
+  "inference_fps": 4.684088294940169,
+  "peak_allocated_MiB": 8013.80029296875,
+  "warmup_frames": 32,
+  "timing": "official offline pipeline; excludes decoding and export; amortized output-frame cost, not streaming latency",
+  "palette": "inferno",
+  "dav2_color_limits": [
+    0.0,
+    2.4434130334854123
+  ],
+  "vda_color_limits": [
+    0.0,
+    4.883504867553711
+  ],
+  "normalization": "fixed per-method clip-wide range",
+  "torch": "2.14.1+cu130",
+  "opencv": "4.14.0"
+}

@@ -1,0 +1,3 @@
+method,ms_per_output_frame,fps,peak_allocated_MiB,measurement
+DA V2 Small,110.78108324285267,9.026811895383029,340.30712890625,independent frame pipeline; prior run
+Video DA Small,213.4887169142855,4.684088294940169,8013.80029296875,offline temporal pipeline; amortized

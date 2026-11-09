@@ -1,0 +1,41 @@
+{
+  "model": "Depth Anything V2 Small",
+  "output": "relative inverse depth; not meters",
+  "revision": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+  "checkpoint_sha256": "715fade13be8f229f8a70cc02066f656f2423a59effd0579197bbf57860e1378",
+  "clip_url": "https://raw.githubusercontent.com/DepthAnything/Video-Depth-Anything/main/assets/example_videos/davis_rollercoaster.mp4",
+  "clip_sha256": "7268cbecd9806a1e90a416de50dc02e50b4ae01428d5971837cf679dd0c87cb8",
+  "frames": 70,
+  "frame_indices": "0-69 inclusive",
+  "source_fps": 24.0,
+  "source_wh": [
+    960,
+    540
+  ],
+  "output_hw": [
+    360,
+    640
+  ],
+  "network_hw": [
+    518,
+    924
+  ],
+  "input_size": 518,
+  "max_res": 640,
+  "precision": "FP16 autocast",
+  "gpu": "Tesla T4",
+  "latency_ms": 110.78108324285267,
+  "fps": 9.026811895383029,
+  "peak_allocated_MiB": 340.30712890625,
+  "timing": "infer_image pipeline including preprocessing and transfers; excludes decoding and export",
+  "warmup": 5,
+  "parameters": 24785089,
+  "normalization": "clip-wide 2nd/98th percentiles",
+  "color_limits": [
+    0.0,
+    2.4434130334854123
+  ],
+  "palette": "inferno",
+  "torch": "2.14.1+cu130",
+  "opencv": "4.14.0"
+}
