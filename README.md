@@ -2,14 +2,18 @@
 
 ## Part 1 · Middlebury Stereo
 
-[Setup and results](part1/middlebury_stereo/README.md) · [Stereo notebook](part1/middlebury_stereo/Part1_Middlebury_Stereo.ipynb)
+[Executed notebook and results](part1/middlebury_stereo/README.md)
 
-The classical stereo baseline evaluates StereoBM and StereoSGBM on 15 Middlebury Quarter training scenes.
+StereoBM/SGBM on 15 quarter-resolution training scenes.
 
-## Part 1 · Frame-wise monocular depth
+## Part 2 · NYUv2 Metric Depth
 
-[Executed notebooks, metrics, figures and videos](part1/monocular_frame_baseline/README.md)
+[UniDepthV2 ViT-S: executed notebook and results](part2/nyuv2_metric/README.md)
 
-## Part 1 · NYUv2 relative-depth baseline
+RGB-only metric inference on 654 test images using the course crop and depth range, without GT scale alignment.
 
-[Executed notebook, evaluation protocol and results](part1/nyuv2_baseline/README.md)
+## Supplementary self-recorded video experiments
+
+[Frame-wise experiments on still, move1 and move2](part1/monocular_frame_baseline/README.md)
+
+These optional experiments do not replace the required rollercoaster comparison. The specified video comparison, Part 3 improvement and application demo remain separate tasks.

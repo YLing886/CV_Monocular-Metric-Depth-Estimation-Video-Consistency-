@@ -1,0 +1,47 @@
+{
+  "model": "lpiccinelli/unidepth-v2-vits14",
+  "hf_revision": "038c238f06c87b6c2f5b3749fd51fbf442b1f218",
+  "code_revision": "8d8cfe4c7ee15297099983607febf0d4f32eb3d6",
+  "split_url": "https://horatio.cs.nyu.edu/mit/silberman/indoor_seg_sup/splits.mat",
+  "split_sha256": "6e081404491a8bfba2f066beaa9713ef6046f9007aa5f799f2a350506a580cee",
+  "dataset_url": "https://horatio.cs.nyu.edu/mit/silberman/nyu_depth_v2/nyu_depth_v2_labeled.mat",
+  "gt": "depths",
+  "crop": [
+    45,
+    471,
+    41,
+    601
+  ],
+  "depth_range": [
+    0.001,
+    10
+  ],
+  "range_endpoints": "inclusive",
+  "alignment": "none",
+  "input": "RGB uint8 CHW; official infer preprocessing; no supplied intrinsics",
+  "output_hw": [
+    480,
+    640
+  ],
+  "encoder_input_shapes": [
+    [
+      1,
+      3,
+      490,
+      644
+    ]
+  ],
+  "resolution_level": null,
+  "precision": "official infer CUDA FP16 autocast; FP32 output evaluation",
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "parameters": 34184323,
+  "timing": "infer pipeline including transfer, preprocessing and postprocessing; excludes disk I/O and scoring",
+  "warmup": 3,
+  "aggregation": "equal per-image mean",
+  "difficult_case_indices": [
+    468,
+    87,
+    516
+  ]
+}
