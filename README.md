@@ -6,6 +6,12 @@
 
 StereoBM/SGBM on 15 quarter-resolution training scenes.
 
+## Part 1 · Rollercoaster Frame-wise Depth
+
+[Executed notebook, comparison video and efficiency](part1/rollercoaster_framewise/README.md)
+
+All 70 supplied frames at 24 FPS, following instructor clarification.
+
 ## Part 2 · NYUv2 Metric Depth
 
 [UniDepthV2 ViT-S: executed notebook and results](part2/nyuv2_metric/README.md)
@@ -16,4 +22,4 @@ RGB-only metric inference on 654 test images using the course crop and depth ran
 
 [Frame-wise experiments on still, move1 and move2](part1/monocular_frame_baseline/README.md)
 
-These optional experiments do not replace the required rollercoaster comparison. The specified video comparison, Part 3 improvement and application demo remain separate tasks.
+These optional experiments do not replace the required rollercoaster comparison. The Part 2 Video Depth Anything comparison, Part 3 improvement and application demo remain to be completed.
