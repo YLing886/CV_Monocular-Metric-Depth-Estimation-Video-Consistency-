@@ -1,21 +1,30 @@
 # Middlebury stereo baseline
 
-[Open the notebook](Part1_Middlebury_Stereo.ipynb) to compare OpenCV StereoBM and StereoSGBM on the 15 Middlebury v3 quarter-resolution training pairs. Each pair uses its own left-view ground truth and camera calibration.
+[Executed notebook](Part1_Middlebury_Stereo.ipynb) · [Per-scene metrics](results/metrics_per_scene.csv) · [Summary](results/metrics_scene_macro.csv)
 
-## Run in Colab
+## Run
 
-1. Download MiddEval3-data-Q.zip and MiddEval3-GT0-Q.zip from the [Middlebury benchmark](https://vision.middlebury.edu/stereo/submit3/).
-2. Put both archives in MyDrive/dataset, or edit ARCHIVES in the first code cell.
-3. Open the notebook in Colab and run all cells. Allow the Drive mount. Outputs go to MyDrive/Project3/results_corrected.
+Download `MiddEval3-data-Q.zip` and `MiddEval3-GT0-Q.zip` from the [Middlebury benchmark](https://vision.middlebury.edu/stereo/submit3/). Place them in `MyDrive/dataset`, or edit `ARCHIVES`. Run the notebook sequentially in Colab and authorize Drive. Results are written to `MyDrive/Project3/results_corrected`. Python, NumPy, pandas, OpenCV, Matplotlib and SciPy are required; matching runs on CPU.
 
-The notebook uses Python, NumPy, pandas, OpenCV, Matplotlib and SciPy. CPU execution is sufficient.
+## Protocol
 
-## Results
+Use all 15 quarter-resolution training scenes, paired by scene name with their calibration and left-view ground truth. No image resizing or cropping is performed. Divide OpenCV fixed-point disparity by 16. Metric depth is `f * (baseline_mm / 1000) / (disparity + doffs)`.
 
-[Summary](results/metrics_scene_macro.csv) · [Per-scene metrics](results/metrics_per_scene.csv) · [Boundary evaluation](results/boundary_selected.csv)
+The evaluation region contains finite, strictly positive GT disparities. Raw predictions are valid when finite and greater than `minDisparity - 1`. Disparity MAE (`EPE`) is measured on valid predictions; `coverage` reports their fraction of GT-valid pixels. Primary results are the `raw/all` rows, averaged equally across scenes. These are quarter-resolution course results, not official leaderboard scores.
 
-Across the 15 scenes, applying the left-right check to SGBM reduced mean absolute disparity error on retained predictions from 1.97 to 1.41 quarter-resolution pixels. Coverage of the known ground truth decreased from 76.0% to 63.6%. Each scene has equal weight.
+| Method | Disparity MAE (px) | Valid prediction fraction |
+|---|---:|---:|
+| StereoBM | 1.925114 | 0.598121 |
+| StereoSGBM | 1.974327 | 0.759808 |
 
-![BM and SGBM results on Adirondack](results/comparison.png)
+BM has slightly lower conditional MAE but substantially lower coverage. Error and coverage must be interpreted together. Optional left-right filtering reduces SGBM MAE to 1.406274 px while retaining 0.636089 coverage. Non-occluded-region, metric-depth and boundary scores are supplementary diagnostics, separate from NYUv2 metric-model evaluation.
 
-![Sensitivity of metric depth to one pixel of disparity error](results/sensitivity.png)
+Timing and environment details are recorded in the per-scene CSV and [manifest](results/manifest.json). CPU timings exclude I/O and plotting. GPU memory and neural checkpoint size are not applicable.
+
+![RGB, disparity, invalid regions, consistency and metric depth](results/comparison.png)
+
+![Ground-truth depth and disparity error](results/gt_error.png)
+
+![Sensitivity to disparity perturbations](results/sensitivity.png)
+
+The executed notebook and result artifacts come from the same supplied run. Full disparity/depth arrays and the point cloud remain in the local/Drive `Middlebury_results.zip`; the small review artifacts are tracked here.

@@ -1,0 +1,899 @@
+{
+  "scenes": [
+    {
+      "scene": "Adirondack",
+      "paths": {
+        "scene": "Adirondack",
+        "left": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Adirondack/im0.png",
+        "right": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Adirondack/im1.png",
+        "calib": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Adirondack/calib.txt",
+        "gt": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Adirondack/disp0GT.pfm",
+        "nocc": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Adirondack/mask0nocc.png"
+      },
+      "pfm": {
+        "scale": -0.003922,
+        "endianness": "little",
+        "stored_samples": "disparity_pixels_no_intensity_scaling"
+      },
+      "calibration": {
+        "cam0": [
+          [
+            1038.018,
+            0.0,
+            322.037
+          ],
+          [
+            0.0,
+            1038.018,
+            243.393
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cam1": [
+          [
+            1038.018,
+            0.0,
+            375.308
+          ],
+          [
+            0.0,
+            1038.018,
+            243.393
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "doffs": 53.271,
+        "baseline": 176.252,
+        "width": 718,
+        "height": 496,
+        "ndisp": 73,
+        "f": 1038.018,
+        "baseline_m": 0.17625200000000002
+      }
+    },
+    {
+      "scene": "ArtL",
+      "paths": {
+        "scene": "ArtL",
+        "left": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/ArtL/im0.png",
+        "right": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/ArtL/im1.png",
+        "calib": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/ArtL/calib.txt",
+        "gt": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/ArtL/disp0GT.pfm",
+        "nocc": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/ArtL/mask0nocc.png"
+      },
+      "pfm": {
+        "scale": -0.003922,
+        "endianness": "little",
+        "stored_samples": "disparity_pixels_no_intensity_scaling"
+      },
+      "calibration": {
+        "cam0": [
+          [
+            935.0,
+            0.0,
+            148.0
+          ],
+          [
+            0.0,
+            935.0,
+            138.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cam1": [
+          [
+            935.0,
+            0.0,
+            198.0
+          ],
+          [
+            0.0,
+            935.0,
+            138.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "doffs": 50.0,
+        "baseline": 160.0,
+        "width": 347,
+        "height": 277,
+        "ndisp": 64,
+        "f": 935.0,
+        "baseline_m": 0.16
+      }
+    },
+    {
+      "scene": "Jadeplant",
+      "paths": {
+        "scene": "Jadeplant",
+        "left": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Jadeplant/im0.png",
+        "right": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Jadeplant/im1.png",
+        "calib": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Jadeplant/calib.txt",
+        "gt": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Jadeplant/disp0GT.pfm",
+        "nocc": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Jadeplant/mask0nocc.png"
+      },
+      "pfm": {
+        "scale": -0.003922,
+        "endianness": "little",
+        "stored_samples": "disparity_pixels_no_intensity_scaling"
+      },
+      "calibration": {
+        "cam0": [
+          [
+            1823.297,
+            0.0,
+            226.653
+          ],
+          [
+            0.0,
+            1823.297,
+            244.689
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cam1": [
+          [
+            1823.297,
+            0.0,
+            427.697
+          ],
+          [
+            0.0,
+            1823.297,
+            244.689
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "doffs": 201.044,
+        "baseline": 380.135,
+        "width": 659,
+        "height": 497,
+        "ndisp": 160,
+        "f": 1823.297,
+        "baseline_m": 0.380135
+      }
+    },
+    {
+      "scene": "Motorcycle",
+      "paths": {
+        "scene": "Motorcycle",
+        "left": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Motorcycle/im0.png",
+        "right": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Motorcycle/im1.png",
+        "calib": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Motorcycle/calib.txt",
+        "gt": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Motorcycle/disp0GT.pfm",
+        "nocc": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Motorcycle/mask0nocc.png"
+      },
+      "pfm": {
+        "scale": -0.003922,
+        "endianness": "little",
+        "stored_samples": "disparity_pixels_no_intensity_scaling"
+      },
+      "calibration": {
+        "cam0": [
+          [
+            999.421,
+            0.0,
+            294.182
+          ],
+          [
+            0.0,
+            999.421,
+            252.932
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cam1": [
+          [
+            999.421,
+            0.0,
+            326.96
+          ],
+          [
+            0.0,
+            999.421,
+            252.932
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "doffs": 32.778,
+        "baseline": 193.001,
+        "width": 741,
+        "height": 497,
+        "ndisp": 70,
+        "f": 999.421,
+        "baseline_m": 0.193001
+      }
+    },
+    {
+      "scene": "MotorcycleE",
+      "paths": {
+        "scene": "MotorcycleE",
+        "left": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/MotorcycleE/im0.png",
+        "right": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/MotorcycleE/im1.png",
+        "calib": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/MotorcycleE/calib.txt",
+        "gt": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/MotorcycleE/disp0GT.pfm",
+        "nocc": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/MotorcycleE/mask0nocc.png"
+      },
+      "pfm": {
+        "scale": -0.003922,
+        "endianness": "little",
+        "stored_samples": "disparity_pixels_no_intensity_scaling"
+      },
+      "calibration": {
+        "cam0": [
+          [
+            999.421,
+            0.0,
+            294.182
+          ],
+          [
+            0.0,
+            999.421,
+            252.932
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cam1": [
+          [
+            999.421,
+            0.0,
+            326.96
+          ],
+          [
+            0.0,
+            999.421,
+            252.932
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "doffs": 32.778,
+        "baseline": 193.001,
+        "width": 741,
+        "height": 497,
+        "ndisp": 70,
+        "f": 999.421,
+        "baseline_m": 0.193001
+      }
+    },
+    {
+      "scene": "Piano",
+      "paths": {
+        "scene": "Piano",
+        "left": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Piano/im0.png",
+        "right": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Piano/im1.png",
+        "calib": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Piano/calib.txt",
+        "gt": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Piano/disp0GT.pfm",
+        "nocc": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Piano/mask0nocc.png"
+      },
+      "pfm": {
+        "scale": -0.003922,
+        "endianness": "little",
+        "stored_samples": "disparity_pixels_no_intensity_scaling"
+      },
+      "calibration": {
+        "cam0": [
+          [
+            713.189,
+            0.0,
+            356.021
+          ],
+          [
+            0.0,
+            713.189,
+            238.263
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cam1": [
+          [
+            713.189,
+            0.0,
+            387.361
+          ],
+          [
+            0.0,
+            713.189,
+            238.263
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "doffs": 31.34,
+        "baseline": 178.089,
+        "width": 707,
+        "height": 481,
+        "ndisp": 65,
+        "f": 713.189,
+        "baseline_m": 0.178089
+      }
+    },
+    {
+      "scene": "PianoL",
+      "paths": {
+        "scene": "PianoL",
+        "left": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/PianoL/im0.png",
+        "right": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/PianoL/im1.png",
+        "calib": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/PianoL/calib.txt",
+        "gt": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/PianoL/disp0GT.pfm",
+        "nocc": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/PianoL/mask0nocc.png"
+      },
+      "pfm": {
+        "scale": -0.003922,
+        "endianness": "little",
+        "stored_samples": "disparity_pixels_no_intensity_scaling"
+      },
+      "calibration": {
+        "cam0": [
+          [
+            713.189,
+            0.0,
+            356.021
+          ],
+          [
+            0.0,
+            713.189,
+            238.263
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cam1": [
+          [
+            713.189,
+            0.0,
+            387.361
+          ],
+          [
+            0.0,
+            713.189,
+            238.263
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "doffs": 31.34,
+        "baseline": 178.089,
+        "width": 707,
+        "height": 481,
+        "ndisp": 65,
+        "f": 713.189,
+        "baseline_m": 0.178089
+      }
+    },
+    {
+      "scene": "Pipes",
+      "paths": {
+        "scene": "Pipes",
+        "left": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Pipes/im0.png",
+        "right": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Pipes/im1.png",
+        "calib": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Pipes/calib.txt",
+        "gt": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Pipes/disp0GT.pfm",
+        "nocc": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Pipes/mask0nocc.png"
+      },
+      "pfm": {
+        "scale": -0.003922,
+        "endianness": "little",
+        "stored_samples": "disparity_pixels_no_intensity_scaling"
+      },
+      "calibration": {
+        "cam0": [
+          [
+            989.886,
+            0.0,
+            392.942
+          ],
+          [
+            0.0,
+            989.886,
+            243.221
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cam1": [
+          [
+            989.886,
+            0.0,
+            412.274
+          ],
+          [
+            0.0,
+            989.886,
+            243.221
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "doffs": 19.331,
+        "baseline": 236.922,
+        "width": 735,
+        "height": 485,
+        "ndisp": 75,
+        "f": 989.886,
+        "baseline_m": 0.236922
+      }
+    },
+    {
+      "scene": "Playroom",
+      "paths": {
+        "scene": "Playroom",
+        "left": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Playroom/im0.png",
+        "right": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Playroom/im1.png",
+        "calib": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Playroom/calib.txt",
+        "gt": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Playroom/disp0GT.pfm",
+        "nocc": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Playroom/mask0nocc.png"
+      },
+      "pfm": {
+        "scale": -0.003922,
+        "endianness": "little",
+        "stored_samples": "disparity_pixels_no_intensity_scaling"
+      },
+      "calibration": {
+        "cam0": [
+          [
+            1004.821,
+            0.0,
+            323.033
+          ],
+          [
+            0.0,
+            1004.821,
+            240.899
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cam1": [
+          [
+            1004.821,
+            0.0,
+            392.829
+          ],
+          [
+            0.0,
+            1004.821,
+            240.899
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "doffs": 69.796,
+        "baseline": 342.789,
+        "width": 699,
+        "height": 476,
+        "ndisp": 83,
+        "f": 1004.821,
+        "baseline_m": 0.342789
+      }
+    },
+    {
+      "scene": "Playtable",
+      "paths": {
+        "scene": "Playtable",
+        "left": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Playtable/im0.png",
+        "right": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Playtable/im1.png",
+        "calib": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Playtable/calib.txt",
+        "gt": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Playtable/disp0GT.pfm",
+        "nocc": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Playtable/mask0nocc.png"
+      },
+      "pfm": {
+        "scale": -0.003922,
+        "endianness": "little",
+        "stored_samples": "disparity_pixels_no_intensity_scaling"
+      },
+      "calibration": {
+        "cam0": [
+          [
+            585.489,
+            0.0,
+            285.413
+          ],
+          [
+            0.0,
+            585.489,
+            234.124
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cam1": [
+          [
+            585.489,
+            0.0,
+            312.353
+          ],
+          [
+            0.0,
+            585.489,
+            234.124
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "doffs": 26.94,
+        "baseline": 193.006,
+        "width": 680,
+        "height": 463,
+        "ndisp": 73,
+        "f": 585.489,
+        "baseline_m": 0.193006
+      }
+    },
+    {
+      "scene": "PlaytableP",
+      "paths": {
+        "scene": "PlaytableP",
+        "left": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/PlaytableP/im0.png",
+        "right": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/PlaytableP/im1.png",
+        "calib": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/PlaytableP/calib.txt",
+        "gt": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/PlaytableP/disp0GT.pfm",
+        "nocc": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/PlaytableP/mask0nocc.png"
+      },
+      "pfm": {
+        "scale": -0.003922,
+        "endianness": "little",
+        "stored_samples": "disparity_pixels_no_intensity_scaling"
+      },
+      "calibration": {
+        "cam0": [
+          [
+            582.389,
+            0.0,
+            285.363
+          ],
+          [
+            0.0,
+            582.389,
+            231.763
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cam1": [
+          [
+            582.389,
+            0.0,
+            310.433
+          ],
+          [
+            0.0,
+            582.389,
+            231.763
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "doffs": 25.07,
+        "baseline": 193.006,
+        "width": 681,
+        "height": 462,
+        "ndisp": 73,
+        "f": 582.389,
+        "baseline_m": 0.193006
+      }
+    },
+    {
+      "scene": "Recycle",
+      "paths": {
+        "scene": "Recycle",
+        "left": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Recycle/im0.png",
+        "right": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Recycle/im1.png",
+        "calib": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Recycle/calib.txt",
+        "gt": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Recycle/disp0GT.pfm",
+        "nocc": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Recycle/mask0nocc.png"
+      },
+      "pfm": {
+        "scale": -0.003922,
+        "endianness": "little",
+        "stored_samples": "disparity_pixels_no_intensity_scaling"
+      },
+      "calibration": {
+        "cam0": [
+          [
+            746.775,
+            0.0,
+            326.835
+          ],
+          [
+            0.0,
+            746.775,
+            239.722
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cam1": [
+          [
+            746.775,
+            0.0,
+            370.947
+          ],
+          [
+            0.0,
+            746.775,
+            239.722
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "doffs": 44.112,
+        "baseline": 178.232,
+        "width": 720,
+        "height": 486,
+        "ndisp": 65,
+        "f": 746.775,
+        "baseline_m": 0.178232
+      }
+    },
+    {
+      "scene": "Shelves",
+      "paths": {
+        "scene": "Shelves",
+        "left": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Shelves/im0.png",
+        "right": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Shelves/im1.png",
+        "calib": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Shelves/calib.txt",
+        "gt": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Shelves/disp0GT.pfm",
+        "nocc": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Shelves/mask0nocc.png"
+      },
+      "pfm": {
+        "scale": -0.003922,
+        "endianness": "little",
+        "stored_samples": "disparity_pixels_no_intensity_scaling"
+      },
+      "calibration": {
+        "cam0": [
+          [
+            1349.525,
+            0.0,
+            288.423
+          ],
+          [
+            0.0,
+            1349.525,
+            244.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cam1": [
+          [
+            1349.525,
+            0.0,
+            335.985
+          ],
+          [
+            0.0,
+            1349.525,
+            244.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "doffs": 47.561,
+        "baseline": 176.506,
+        "width": 738,
+        "height": 497,
+        "ndisp": 60,
+        "f": 1349.525,
+        "baseline_m": 0.176506
+      }
+    },
+    {
+      "scene": "Teddy",
+      "paths": {
+        "scene": "Teddy",
+        "left": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Teddy/im0.png",
+        "right": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Teddy/im1.png",
+        "calib": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Teddy/calib.txt",
+        "gt": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Teddy/disp0GT.pfm",
+        "nocc": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Teddy/mask0nocc.png"
+      },
+      "pfm": {
+        "scale": -0.003922,
+        "endianness": "little",
+        "stored_samples": "disparity_pixels_no_intensity_scaling"
+      },
+      "calibration": {
+        "cam0": [
+          [
+            1500.0,
+            0.0,
+            199.0
+          ],
+          [
+            0.0,
+            1500.0,
+            187.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cam1": [
+          [
+            1500.0,
+            0.0,
+            251.0
+          ],
+          [
+            0.0,
+            1500.0,
+            187.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "doffs": 52.0,
+        "baseline": 80.0,
+        "width": 450,
+        "height": 375,
+        "ndisp": 64,
+        "f": 1500.0,
+        "baseline_m": 0.08
+      }
+    },
+    {
+      "scene": "Vintage",
+      "paths": {
+        "scene": "Vintage",
+        "left": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Vintage/im0.png",
+        "right": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Vintage/im1.png",
+        "calib": "/content/drive/MyDrive/Project3/data/MiddEval3/trainingQ/Vintage/calib.txt",
+        "gt": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Vintage/disp0GT.pfm",
+        "nocc": "/content/drive/MyDrive/Project3/ground_truth/MiddEval3/trainingQ/Vintage/mask0nocc.png"
+      },
+      "pfm": {
+        "scale": -0.003922,
+        "endianness": "little",
+        "stored_samples": "disparity_pixels_no_intensity_scaling"
+      },
+      "calibration": {
+        "cam0": [
+          [
+            992.854,
+            0.0,
+            263.061
+          ],
+          [
+            0.0,
+            992.854,
+            239.773
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "cam1": [
+          [
+            992.854,
+            0.0,
+            299.693
+          ],
+          [
+            0.0,
+            992.854,
+            239.773
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "doffs": 36.633,
+        "baseline": 195.187,
+        "width": 722,
+        "height": 480,
+        "ndisp": 190,
+        "f": 992.854,
+        "baseline_m": 0.195187
+      }
+    }
+  ],
+  "opencv": "5.0.0",
+  "numpy": "2.4.6",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cv_threads": 2,
+  "gpu_memory": "N/A: CPU pipeline",
+  "model_size": "N/A: classical methods",
+  "alignment": "none",
+  "resolution": "native Q",
+  "lr_threshold_px": 1.0
+}
