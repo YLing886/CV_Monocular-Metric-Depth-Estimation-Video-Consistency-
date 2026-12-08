@@ -1,0 +1,4 @@
+calibration_images,a,b,sampled_calibration_AbsRel,optimizer_success,optimizer_message,optimizer_evaluations,fallback_to_scale,at_search_boundary
+50,0.9755044236085323,-0.06110106627454913,0.11111710634786333,True,Optimization terminated successfully.,144,False,False
+200,0.9767094704541892,-0.07082622936817891,0.10625353886096198,True,Optimization terminated successfully.,120,False,False
+600,0.9682846822467136,-0.056779748045350006,0.10660525567614475,True,Optimization terminated successfully.,149,False,False

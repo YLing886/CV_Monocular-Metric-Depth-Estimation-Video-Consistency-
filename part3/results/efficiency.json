@@ -1,0 +1,18 @@
+{
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "encoder_input_shapes": [
+    [
+      1,
+      3,
+      490,
+      644
+    ]
+  ],
+  "model_pipeline_ms": 45.598145849942284,
+  "scale_shift_cpu_ms": 0.25319220499909534,
+  "peak_allocated_MiB": 418.896484375,
+  "note": "20 repeated development-image pipeline calls; 3 warmups; disk/scoring excluded; affine transform timed separately on CPU",
+  "precision": "official infer autocast; float32 output",
+  "prediction_cache": "/content/drive/MyDrive/Project3/part3_scale/cache/predictions_977ce904f0a7d6f8"
+}

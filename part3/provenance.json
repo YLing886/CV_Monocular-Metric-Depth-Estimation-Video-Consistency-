@@ -1,0 +1,7 @@
+{
+  "archive": "affine_28f1p877.zip",
+  "archive_sha256": "e7fcffdcff208533f1740bbf5fedb006e7a05069803f28a7440b13a455936a30",
+  "source_notebook": "Part3_Metric_Calibration.ipynb",
+  "source_notebook_sha256": "523fbb319f05a82603fadf035f946c451878db8a6104d25fe305eb41bd2b966f",
+  "documentation_edit": "Markdown timing updated to match result archive; code and outputs preserved"
+}
