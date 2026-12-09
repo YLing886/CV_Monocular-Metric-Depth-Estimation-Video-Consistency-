@@ -41,9 +41,3 @@ Completed background-blur demonstration on three NYUv2 development images, with 
 [Executed point-cloud notebook, reference data and results](demo/pointcloud/README.md)
 
 Three NYUv2 test examples illustrate the largest gain, median-like gain and largest loss under frozen scale calibration. Includes the 18-second synchronized video, twelve colored point clouds, depth/error panels and reproduction checks.
-
-## Supplementary self-recorded video experiments
-
-[Frame-wise experiments on still, move1 and move2](part1/monocular_frame_baseline/README.md)
-
-These optional experiments do not replace the required rollercoaster comparison. The Part 2 video comparison is available above. The Part 3 calibration experiment is complete and linked above. The application demo is complete and linked above. Final report and submission packaging remain to be finalized.
