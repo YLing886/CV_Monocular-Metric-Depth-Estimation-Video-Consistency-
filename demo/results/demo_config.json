@@ -1,0 +1,61 @@
+{
+  "application": "depth-aware background blur",
+  "indices": [
+    487,
+    1401,
+    1403
+  ],
+  "selection": "first three fixed validation indices",
+  "near_m": 2.0,
+  "far_m": 3.0,
+  "sigma_pixels": 12.0,
+  "normalization": "none; fixed metric thresholds",
+  "invalid_GT_policy": "preserve RGB for all methods",
+  "frozen_parameters": {
+    "scale": 0.94,
+    "affine_a": 0.9682846822467136,
+    "affine_b_m": -0.056779748045350006,
+    "hf_revision": "038c238f06c87b6c2f5b3749fd51fbf442b1f218",
+    "code_revision": "8d8cfe4c7ee15297099983607febf0d4f32eb3d6",
+    "split_sha256": "6e081404491a8bfba2f066beaa9713ef6046f9007aa5f799f2a350506a580cee"
+  },
+  "methods": {
+    "original": [
+      1.0,
+      0.0
+    ],
+    "scale_only": [
+      0.94,
+      0.0
+    ],
+    "scale_bias": [
+      0.9682846822467136,
+      -0.056779748045350006
+    ]
+  },
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "encoder_input_shapes": [
+    [
+      1,
+      3,
+      490,
+      644
+    ]
+  ],
+  "prediction_cache": "/content/drive/MyDrive/Project3/part3_scale/cache/predictions_977ce904f0a7d6f8",
+  "source_comparison": "rgb_dav2_vda_comparison.mp4",
+  "comparison_metadata": {
+    "frames": 70,
+    "fps": 24.0,
+    "width": 1920,
+    "height": 360
+  },
+  "comparison_sha256": "644cf4b476819968d7774ce71b1f7e177afda429f9926f4487285b9fb804ff8c",
+  "clip_protocol": "70 frames at 24 FPS, per instructor clarification recorded in project; PDF states first 100",
+  "limitations": [
+    "image-space blur; foreground color leakage",
+    "global calibration does not repair boundaries",
+    "three development examples; no universal visual improvement claim"
+  ]
+}
