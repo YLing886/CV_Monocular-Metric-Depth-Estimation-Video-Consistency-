@@ -58,7 +58,7 @@ The source run used a Tesla T4 with default FP16 inference, encoder input 490 ×
 
 The supplied visual-review CSV remains pending; successful inference/export does not imply that qualitative observations have been filled in.
 
-The notebook was reorganized after execution to move encoded reference records into supplied data files. All 32 original outputs are preserved; inference, calibration, selection, and rendering are unchanged. This complements the existing [background-blur demo](../README.md) and [rollercoaster comparison](../../part2/rollercoaster_video/README.md).
+The notebook was reorganized after execution to move encoded reference records into supplied data files. All 32 original outputs are preserved; inference, calibration, selection, and rendering are unchanged. This is the project's selected [application demo](../README.md) and complements the existing [rollercoaster comparison](../../part2/rollercoaster_video/README.md).
 
 ## Sources
 

@@ -28,7 +28,7 @@ The bias experiment is reported as follow-up exploration after inspection of the
 
 ## Reproduction
 
-Open the notebook in a fresh Colab T4 GPU session and run sequentially. Authorize Drive. Dependencies and official data downloads are included. UniDepth code is pinned to `8d8cfe4c7ee15297099983607febf0d4f32eb3d6`; weight revision is `038c238f06c87b6c2f5b3749fd51fbf442b1f218`. Compatible predictions under `MyDrive/Project3/part3_scale/cache` are reused. Save the executed notebook and exported result ZIP; retain raw prediction caches separately. The separate application demo is not included.
+Open the notebook in a fresh Colab T4 GPU session and run sequentially. Authorize Drive. Dependencies and official data downloads are included. UniDepth code is pinned to `8d8cfe4c7ee15297099983607febf0d4f32eb3d6`; weight revision is `038c238f06c87b6c2f5b3749fd51fbf442b1f218`. Compatible predictions under `MyDrive/Project3/part3_scale/cache` are reused. Save the executed notebook and exported result ZIP; retain raw prediction caches separately. The selected point-cloud application is provided separately in [demo/pointcloud](../demo/pointcloud/README.md).
 
 Executed computational cells and outputs are preserved from the supplied merged notebook. Documentation timing is aligned with the supplied result archive; predictions are unchanged. The three-way run includes both scale-only and scale-and-bias calibration.
 
@@ -57,4 +57,4 @@ Global transforms change absolute distances but do not recover local geometry or
 
 The supplied rerun records 45.60 ms/model call, 0.2532 ms/CPU affine transform, and 418.90 MiB peak allocated model GPU memory on T4, Torch 2.14.1+cu130. The model benchmark repeats one development image 20 times after three warmups, excluding disk I/O/scoring; transformation is timed separately. Offline fitting cost is not included and timing variation is not a model speedup. See [efficiency.json](results/efficiency.json) and [environment.txt](results/environment.txt).
 
-Large raw floating-point predictions remain in the versioned Drive cache and are not duplicated in Git. The source archive's predictions directory is empty by design. Source hashes are recorded in [provenance.json](provenance.json). The separate application demo and final report packaging remain outstanding.
+Large raw floating-point predictions remain in the versioned Drive cache and are not duplicated in Git. The source archive's predictions directory is empty by design. Source hashes are recorded in [provenance.json](provenance.json). The selected [point-cloud application demo](../demo/README.md) is available separately. Final report and course submission packaging remain to be completed.

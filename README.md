@@ -30,14 +30,10 @@ Same 70 rollercoaster frames as Part 1; offline relative-depth comparison and ef
 
 Development-only global scale calibration reduces test AbsRel by 11.33%. A follow-up scale-and-bias extension reduces it by 12.21% relative to original. The three-way comparison uses the same 654 NYUv2 test images, course protocol and pinned Part 2 model versions. Calibration-size ablations and improvement/failure examples are included.
 
-## Depth-Aware Application Demo
+## Point-Cloud Application Demo
 
-[Executed notebook, comparison panels and application video](demo/README.md)
+[Demo overview](demo/README.md) · [Executed notebook, reference data and results](demo/pointcloud/README.md)
 
-Completed background-blur demonstration on three NYUv2 development images, with identical metric thresholds for original, scale-only and scale-and-bias depth. The 15-second video, GT reference, diagnostics and limitations are included. The final `depth_results.zip` is retained separately for course submission rather than duplicated in Git.
+The selected application is metric point-cloud visualization on three NYUv2 test examples: largest scale-calibration gain, nearest median gain, and largest loss. Includes the 18-second synchronized video, twelve colored point clouds, RGB/depth/error panels and Part 3 reproduction checks. All variants share estimated intrinsics and metric viewing settings; the GT-depth reference is not independently calibrated 3D ground truth.
 
-### Metric point-cloud visualization
-
-[Executed point-cloud notebook, reference data and results](demo/pointcloud/README.md)
-
-Three NYUv2 test examples illustrate the largest gain, median-like gain and largest loss under frozen scale calibration. Includes the 18-second synchronized video, twelve colored point clouds, depth/error panels and reproduction checks.
+For the final course submission, combine the point-cloud application outputs with the existing [70-frame RGB/depth comparison](part2/rollercoaster_video/results/rgb_dav2_vda_comparison.mp4) in `depth_results.zip`. The complete ZIP is maintained separately rather than duplicated in Git.
