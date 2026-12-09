@@ -1,0 +1,28 @@
+{
+  "application": "metric point-cloud demo",
+  "selected_indices": [
+    468,
+    1101,
+    1249
+  ],
+  "parameters_refitted": false,
+  "within_reference_tolerances": true,
+  "reproduction_tolerances": {
+    "AbsRel": 0.001,
+    "RMSE": 0.003,
+    "delta1": 0.003
+  },
+  "estimated_intrinsics": true,
+  "point_stride": 5,
+  "video_frames": 216,
+  "video_fps": 12,
+  "render_seconds": 113.44195045699999,
+  "source": {
+    "repository": "YLing886/CV_Monocular-Metric-Depth-Estimation-Video-Consistency-",
+    "commit": "593dd0933ad71e1ab988d9fd805e2a40a93390d7",
+    "per_image_blob": "2771657314cf8a4cfa2f3eb560255678b1672540",
+    "frozen_blob": "cc8b44b2cba3235bbb18bb6b9411534d5a65ec1a",
+    "notebook_blob": "b4a6b6f185b0bd81a5b506bda42f03ffca1178e6"
+  },
+  "manual_visual_review": "pending"
+}

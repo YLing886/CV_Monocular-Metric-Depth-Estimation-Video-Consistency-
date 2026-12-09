@@ -1,0 +1,10 @@
+{
+  "repository": "YLing886/CV_Monocular-Metric-Depth-Estimation-Video-Consistency-",
+  "commit": "593dd0933ad71e1ab988d9fd805e2a40a93390d7",
+  "per_image_blob": "2771657314cf8a4cfa2f3eb560255678b1672540",
+  "frozen_blob": "cc8b44b2cba3235bbb18bb6b9411534d5a65ec1a",
+  "notebook_blob": "b4a6b6f185b0bd81a5b506bda42f03ffca1178e6",
+  "reference_sha256": "d201a3b08eef24d42ea57483367b24550629495a6179c2be3d8d879fb95b0389",
+  "selection": "scale-only AbsRel gain: maximum, nearest median, minimum",
+  "median_gain": 0.01909625834627395
+}

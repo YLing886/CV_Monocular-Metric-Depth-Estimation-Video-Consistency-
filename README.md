@@ -36,6 +36,12 @@ Development-only global scale calibration reduces test AbsRel by 11.33%. A follo
 
 Completed background-blur demonstration on three NYUv2 development images, with identical metric thresholds for original, scale-only and scale-and-bias depth. The 15-second video, GT reference, diagnostics and limitations are included. The final `depth_results.zip` is retained separately for course submission rather than duplicated in Git.
 
+### Metric point-cloud visualization
+
+[Executed point-cloud notebook, reference data and results](demo/pointcloud/README.md)
+
+Three NYUv2 test examples illustrate the largest gain, median-like gain and largest loss under frozen scale calibration. Includes the 18-second synchronized video, twelve colored point clouds, depth/error panels and reproduction checks.
+
 ## Supplementary self-recorded video experiments
 
 [Frame-wise experiments on still, move1 and move2](part1/monocular_frame_baseline/README.md)

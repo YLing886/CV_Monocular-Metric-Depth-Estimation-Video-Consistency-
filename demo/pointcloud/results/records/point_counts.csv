@@ -1,0 +1,13 @@
+index_0based,method,points,sampled_pixels,excluded_prediction_pixels,gt_reference
+468,original,9632,9632,0,False
+468,scale_only,9632,9632,0,False
+468,scale_shift,9632,9632,0,False
+468,gt_reference,9632,9632,0,True
+1101,original,9632,9632,0,False
+1101,scale_only,9632,9632,0,False
+1101,scale_shift,9632,9632,0,False
+1101,gt_reference,9632,9632,0,True
+1249,original,9632,9632,0,False
+1249,scale_only,9632,9632,0,False
+1249,scale_shift,9632,9632,0,False
+1249,gt_reference,9632,9632,0,True

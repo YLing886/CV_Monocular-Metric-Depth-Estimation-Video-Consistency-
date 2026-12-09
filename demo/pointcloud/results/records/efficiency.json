@@ -1,0 +1,21 @@
+{
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "encoder_shapes": [
+    [
+      1,
+      3,
+      490,
+      644
+    ]
+  ],
+  "precision": "official infer FP16 autocast",
+  "per_image_ms": [
+    83.13494699999069,
+    69.16083400000161,
+    67.96352099999581
+  ],
+  "mean_ms": 73.41976733332937,
+  "peak_allocated_MiB": 418.896484375,
+  "note": "One warmup, three calls including CPU transfer; excludes downloads and rendering."
+}
